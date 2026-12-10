@@ -4,11 +4,20 @@
 
 **[简体中文](README.md) | [English](README.en.md)**
 
+[![License: MIT](https://img.shields.io/github/license/jia295339800/pdf-layout-translate)](LICENSE)
+[![Version](https://img.shields.io/github/v/tag/jia295339800/pdf-layout-translate?label=version&sort=semver)](https://github.com/jia295339800/pdf-layout-translate/tags)
+[![Stars](https://img.shields.io/github/stars/jia295339800/pdf-layout-translate?style=social)](https://github.com/jia295339800/pdf-layout-translate/stargazers)
 </div>
 
 **Translate any beautifully-formatted PDF / Word document into Chinese as-is — layout intact, charts in place, text selectable.**
 
 A translation-craft skill for AI Agents: don't re-typeset, just swap the words.
+
+<div align="center">
+<img src="docs/comparison.png" alt="Before/after comparison: layout, charts and colors kept as-is, text swapped to Chinese" width="620">
+<p><sub>Top: report cover; bottom: chart page. Left: original; right: Chinese output — zero layout drift, in-chart text translated too.</sub></p>
+</div>
+
 
 ---
 
@@ -156,6 +165,7 @@ A: The craft is the same — swap the target font and character set. The handboo
 
 ## Changelog
 
+- **v1.8.1** (2026-12-10) — Polish release: before/after comparison image, repo badges, and MIT LICENSE; SKILL.md content unchanged
 - **v1.8.0** (2026-11-30) — Added Pit 33 "Vector-outline Invisible Labels": slanted/special-font in-chart labels may be vector outlines, invisible to text scans; added the `references/audit_vector_labels.py` audit tool
 - **v1.7.0** (2026-11-29) — Added Pit 32 "CFF Subset Blank Render": pyftsubset CFF subsets render Chinese blank in MuPDF 1.27; added the `references/otf2ttf.py` conversion tool
 - **v1.6.0** (2026-11-29) — Distilled the Morgan Stanley strategy-report job: Pit 30 "Page-level Overlay", Pit 31 "Connected-component Merge Misses", automatic subset extraction, bad-xref handling, and status-word translation
@@ -177,3 +187,5 @@ A: The craft is the same — swap the target font and character set. The handboo
 
 Found a problem or have a new pit to contribute? Open an [Issue](https://github.com/jia295339800/pdf-layout-translate/issues) or a PR —
 every new pit is a tuition waiver for the next user.
+
+This project is released under the [MIT](LICENSE) license — use it, fork it, redistribute it.

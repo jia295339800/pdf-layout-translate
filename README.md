@@ -4,11 +4,20 @@
 
 **[简体中文](README.md) | [English](README.en.md)**
 
+[![License: MIT](https://img.shields.io/github/license/jia295339800/pdf-layout-translate)](LICENSE)
+[![Version](https://img.shields.io/github/v/tag/jia295339800/pdf-layout-translate?label=version&sort=semver)](https://github.com/jia295339800/pdf-layout-translate/tags)
+[![Stars](https://img.shields.io/github/stars/jia295339800/pdf-layout-translate?style=social)](https://github.com/jia295339800/pdf-layout-translate/stargazers)
 </div>
 
 **把任何排版精美的 PDF / Word 原样翻成中文 —— 版式不动、图表不跑、文字可选中。**
 
 给 AI Agent 用的翻译工艺技能：不重排版，只换字。
+
+<div align="center">
+<img src="docs/comparison.png" alt="翻译前后对比：版式、图表、配色原样保留，文字换成中文" width="620">
+<p><sub>上：报告封面；下：图表页。左为原文，右为中文成品——版式零变动，图内文字也翻了。</sub></p>
+</div>
+
 
 ---
 
@@ -153,6 +162,7 @@ A：工艺上同源，把目标字体和字符集换掉即可，但手册按中�
 
 ## 版本
 
+- **v1.8.1**（2026-12-10）— 门面升级：新增翻译前后对比图、仓库徽章与 MIT LICENSE；SKILL.md 内容不变
 - **v1.8.0**（2026-11-30）— 新增坑 33「矢量轮廓隐形标签」：斜排/特殊字体的图内标签可能是矢量轮廓，文字扫描全部隐形；新增 `references/audit_vector_labels.py` 审计工具
 - **v1.7.0**（2026-11-29）— 新增坑 32「CFF 子集渲染空白」：pyftsubset CFF 子集在 MuPDF 1.27 渲染中文全空白；新增 `references/otf2ttf.py` 转换工具
 - **v1.6.0**（2026-11-29）— 沉淀大摩策略报告实战：坑 30「页面级覆盖」、坑 31「连通域合并漏检」、子集自动提取、坏 xref 口径、状态词译中
@@ -174,3 +184,5 @@ A：工艺上同源，把目标字体和字符集换掉即可，但手册按中�
 
 发现问题或有新坑要贡献，欢迎提 [Issue](https://github.com/jia295339800/pdf-layout-translate/issues) 或 PR——
 每一条新坑，都是下一位使用者的学费减免。
+
+本项目以 [MIT](LICENSE) 协议开源——放心拿去用、改、再分发。
